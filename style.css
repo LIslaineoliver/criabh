@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produtos | Cria do Morro</title>
+  <meta name="description" content="Veja os produtos da Cria do Morro: moda urbana com estilo, atitude e identidade da quebrada." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="container nav">
+      <a class="logo" href="index.html">CRIA DO MORRO</a>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a class="ativo" href="produtos.html">Produtos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pagina-interna">
+    <section class="container cabecalho-pagina">
+      <span class="tag">Produtos em destaque</span>
+      <h1>Peças com presença e identidade.</h1>
+      <p>Modelos pensados para quem gosta de estilo urbano, conforto e atitude.</p>
+    </section>
+
+    <section class="container produtos-grid">
+      <article class="produto-card">
+        <img src="assets/persona-cria-do-morro.png" alt="Modelo da marca Cria do Morro" />
+        <div class="produto-info">
+          <h2>Camiseta Cria Classic</h2>
+          <p>Visual urbano, tecido confortável e acabamento moderno.</p>
+          <strong>R$ 59,90</strong>
+        </div>
+      </article>
+      <article class="produto-card">
+        <img src="assets/persona-cria-do-morro.png" alt="Modelo da marca Cria do Morro" />
+        <div class="produto-info">
+          <h2>Boné Quebrada Style</h2>
+          <p>Modelo casual para completar o visual com atitude.</p>
+          <strong>R$ 39,90</strong>
+        </div>
+      </article>
+      <article class="produto-card">
+        <img src="assets/persona-cria-do-morro.png" alt="Modelo da marca Cria do Morro" />
+        <div class="produto-info">
+          <h2>Conjunto Street Vibe</h2>
+          <p>Peça ideal para quem quer presença e autenticidade.</p>
+          <strong>R$ 129,90</strong>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-flex">
+      <p>© 2026 Cria do Morro</p>
+      <a href="https://wa.me/5531999999999?text=Olá!%20Tenho%20interesse%20nos%20produtos%20da%20Cria%20do%20Morro" target="_blank">Pedir pelo WhatsApp</a>
+    </div>
+  </footer>
+</body>
+</html>
